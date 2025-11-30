@@ -1,0 +1,17 @@
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+header-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+}
